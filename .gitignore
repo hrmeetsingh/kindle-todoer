@@ -1,0 +1,5 @@
+# Reference checkouts of KOReader used while developing (not part of the plugin)
+.tmp/
+.claude/
+.DS_Store
+__pycache__/
